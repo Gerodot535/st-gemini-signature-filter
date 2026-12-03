@@ -1,0 +1,11 @@
+{
+  "display_name": "Фильтр сигнатур Gemini",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Gerodot535",
+  "version": "0.1.0-beta.1",
+  "homePage": "https://github.com/Gerodot535/st-gemini-signature-filter"
+}

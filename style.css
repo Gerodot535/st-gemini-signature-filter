@@ -1,0 +1,36 @@
+#gsf-settings {
+    margin: 10px 0;
+    border: 1px solid var(--SmartThemeBorderColor, #666);
+    border-radius: 8px;
+    color: var(--SmartThemeBodyColor, inherit);
+    font: 14px/1.5 system-ui, sans-serif;
+}
+#gsf-settings summary {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 44px;
+    padding: 10px 12px;
+    cursor: pointer;
+    list-style: none;
+}
+#gsf-settings summary::-webkit-details-marker { display: none; }
+#gsf-settings summary::after { content: '+'; margin-left: auto; }
+#gsf-settings[open] > summary::after,
+#gsf-settings details[open] > summary::after { content: '−'; }
+#gsf-settings svg { flex: 0 0 auto; }
+#gsf-state { margin-left: auto; font-size: 12px; opacity: .75; }
+#gsf-settings > summary::after { margin-left: 0; }
+#gsf-settings .gsf-body { padding: 12px; border-top: 1px solid var(--SmartThemeBorderColor, #666); }
+#gsf-settings p { margin: 12px 0 0; font-size: 13px; overflow-wrap: anywhere; }
+#gsf-settings .gsf-option { display: flex; align-items: center; gap: 10px; position: relative; min-height: 44px; cursor: pointer; }
+#gsf-settings .gsf-option input { position: absolute; width: 20px; height: 20px; margin: 0; opacity: 0; }
+#gsf-settings .gsf-box { display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; flex: 0 0 20px; border: 1px solid currentColor; border-radius: 4px; }
+#gsf-settings .gsf-box svg { opacity: 0; }
+#gsf-settings input:checked + .gsf-box svg { opacity: 1; }
+#gsf-settings input:focus-visible + .gsf-box { outline: 2px solid currentColor; outline-offset: 3px; }
+#gsf-settings input:disabled ~ span { opacity: .5; }
+#gsf-settings #gsf-status { padding-top: 10px; border-top: 1px solid var(--SmartThemeBorderColor, #666); }
+#gsf-settings .gsf-notes { margin-top: 12px; }
+#gsf-settings .gsf-notes > summary { padding-left: 0; padding-right: 0; }
+#gsf-settings .gsf-notes > p:last-child { margin-bottom: 4px; }
